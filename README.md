@@ -12,6 +12,10 @@ keylog. No server, no dependencies on the victim, no config files.
 
 ---
 
+## Virustotal:
+<img width="1848" height="436" alt="image" src="https://github.com/user-attachments/assets/2a109d71-4ede-48d4-bb88-16e86c20bd2a" />
+
+
 ## Contents
 
 - [How it works](#how-it-works)
